@@ -43,3 +43,13 @@ The current model achieved approximately 66% accuracy on the test dataset.
 
 ## Disclaimer
 This is an educational machine learning project and is not intended for clinical decision-making.
+## Project Visualisations
+
+### 1. No-Show Percentage by Age Group
+![Age Group Analysis](graphs/age_group_analysis.png)
+
+### 2. No-Show Distribution
+![No-Show Distribution](graphs/no_show_distribution.png)
+
+### 3. Impact of SMS Reminders
+![SMS Reminder Analysis](graphs/sms_reminder_analysis.png)
