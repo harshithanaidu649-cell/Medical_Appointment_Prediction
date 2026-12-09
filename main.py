@@ -66,8 +66,9 @@ plt.xlabel("No-Show")
 plt.ylabel("Number of Patients")
 
 plt.tight_layout()
+plt.savefig("graphs/no_show_distribution.png", dpi=300)
 plt.show()
-# 6. No-Show Analysis by Age
+
 
 print("\nNo-Show Analysis by Age")
 
